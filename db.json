@@ -1,0 +1,456 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Butterfly Air  Spray",
+            "price": "399",
+            "category": "airfreshner",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwa8d8d22a/large/026680700_alt_1.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Butterfly Fine  Mist",
+            "price": "1099",
+            "category": "new",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw9b2e2832/large/028014566_alt_1.jpg"
+        },
+        {
+            "id": 3,
+            "name": "Butterfly Men Toilette",
+            "price": "1099",
+            "category": "men",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw51177d3e/large/028013403_alt_1.jpg"
+        },
+        {
+            "id": 4,
+            "name": "Body Lotion Lavender",
+            "price": "999",
+            "category": "candle",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw884b89a2/large/028016510.jpg"
+        }
+    ],
+    "candle": [
+        {
+            "id": 1,
+            "name": "Body Lotion Lavender",
+            "price": "999",
+            "category": "candle",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw884b89a2/large/028016510.jpg",
+            "description": [
+                "Infused with pure lavender essential oil for calming relaxation.",
+                "Hydrates and nourishes skin for 24-hour softness.",
+                "Non-greasy, fast-absorbing formula perfect for daily use.",
+                "Leaves a light floral scent that soothes your senses."
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Moisturizing Body Cream",
+            "price": "1199",
+            "category": "candle",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwa56e3996/large/028013573_alt_1.jpg",
+            "description": [
+                "Deeply moisturizing cream enriched with shea butter and vitamin E.",
+                "Locks in hydration for long-lasting smoothness.",
+                "Rich creamy texture melts effortlessly into your skin.",
+                "Perfect for dry to extra-dry skin, leaving a silky finish."
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Shea Butter Body Cream",
+            "price": "1299",
+            "category": "candle",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwfdc53234/large/028013574_alt_1.jpg",
+            "description": [
+                "Formulated with 100% pure shea butter for deep nourishment.",
+                "Restores softness and elasticity to the skin.",
+                "Lightly scented with warm vanilla and amber notes.",
+                "Dermatologist-tested for all skin types."
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Coconut Milk Body Cream",
+            "price": "1399",
+            "category": "candle",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwd9ea5ae0/large/028013583_alt_1.jpg",
+            "description": [
+                "Enriched with coconut milk and essential oils for tropical hydration.",
+                "Gives your skin a smooth, radiant glow instantly.",
+                "Light, creamy texture absorbs quickly with no stickiness.",
+                "A beachy coconut fragrance that lasts all day."
+            ]
+        },
+        {
+            "id": 5,
+            "name": "Vanilla Bean Body Cream",
+            "price": "1499",
+            "category": "candle",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwa721afe8/large/028013579_alt_1.jpg",
+            "description": [
+                "A cozy blend of warm vanilla and sweet cream.",
+                "Richly moisturizing cream leaves your skin soft and glowing.",
+                "Perfect for night-time skincare routine.",
+                "Infused with shea butter and cocoa butter for extra nourishment."
+            ]
+        },
+        {
+            "id": 6,
+            "name": "Warm Body Cream",
+            "price": "1599",
+            "category": "candle",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwd6640f82/large/028017422.jpg",
+            "description": [
+                "Luxurious warm fragrance with hints of amber and musk.",
+                "Deeply hydrates even the driest skin for 24 hours.",
+                "Velvety smooth formula for all-day comfort.",
+                "Ideal for cozy evenings and special occasions."
+            ]
+        },
+        {
+            "id": 7,
+            "name": "Soothing Lavender Candle",
+            "price": "1199",
+            "category": "candle",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwa721afe8/large/028013579_alt_1.jpg",
+            "description": [
+                "Calming lavender aroma to relax your body and mind.",
+                "Made with soy-based wax and essential oils.",
+                "Burns evenly with up to 45 hours of fragrance time.",
+                "Perfect for meditation, bedtime, or spa-like ambiance."
+            ]
+        },
+        {
+            "id": 8,
+            "name": "Vanilla Spice Candle",
+            "price": "1299",
+            "category": "candle",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw1f22ee36/large/028013578_alt_1.jpg",
+            "description": [
+                "A comforting blend of vanilla bean, cinnamon, and nutmeg.",
+                "Creates a cozy, festive atmosphere instantly.",
+                "Hand-poured for consistent burn and even scent throw.",
+                "Perfect gift for home fragrance lovers."
+            ]
+        }
+    ],
+    "new": [
+        {
+            "id": 1,
+            "name": "Butterfly Fine Fragrance Mist",
+            "price": "1099",
+            "category": "new",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw9b2e2832/large/028014566_alt_1.jpg",
+            "description": [
+                "Delightful blend of raspberry nectar, iris petals, and airy vanilla.",
+                "Leaves a long-lasting, sweet and floral fragrance.",
+                "Perfect for daily use or gifting.",
+                "Lightweight mist that refreshes without overpowering."
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Gingham Love Fine Fragrance Mist",
+            "price": "1199",
+            "category": "new",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw4730d041/large/028014090.jpg",
+            "description": [
+                "Sweet and romantic fragrance with hints of sugared berries and rose petals.",
+                "Infused with essential oils for a refreshing experience.",
+                "Leaves skin delicately scented all day long.",
+                "Beautifully packaged for gifting or personal indulgence."
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Into The Night Fine Fragrance Mist",
+            "price": "1299",
+            "category": "new",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw7416f9ae/large/028013606_alt_1.jpg",
+            "description": [
+                "Mysterious and seductive notes of dark berries and amber.",
+                "Perfect evening fragrance that lasts for hours.",
+                "Rich, luxurious scent ideal for special occasions.",
+                "Leaves a sparkling, confident aura wherever you go."
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Japanese Cherry Blossom Fine Fragrance Mist",
+            "price": "1399",
+            "category": "new",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw43cb88ee/large/028015125_alt_1.jpg",
+            "description": [
+                "Iconic floral fragrance inspired by the beauty of cherry blossoms.",
+                "Blends pear, mimosa petals, and sandalwood for a classic scent.",
+                "Elegant and timeless aroma suitable for all occasions.",
+                "Light mist formula offers soft, feminine freshness."
+            ]
+        },
+        {
+            "id": 5,
+            "name": "A Thousand Wishes Fine Fragrance Mist",
+            "price": "1499",
+            "category": "new",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw749d57e1/large/028011617_alt_1.jpg",
+            "description": [
+                "Sparkling champagne, peonies, and almond crème blend for a festive scent.",
+                "Perfect for special celebrations or romantic evenings.",
+                "Leaves a lasting glow of sweetness and charm.",
+                "Luxurious packaging makes it a thoughtful gift."
+            ]
+        },
+        {
+            "id": 6,
+            "name": "Pure Wonder Fine Fragrance Mist",
+            "price": "1599",
+            "category": "new",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwcc45856b/large/028013622.jpg",
+            "description": [
+                "A radiant blend of icy rose, star jasmine, and warm amber.",
+                "Uplifting and graceful scent for everyday elegance.",
+                "Infused with natural essential oils for freshness.",
+                "Gives a subtle shimmer and refined aura."
+            ]
+        },
+        {
+            "id": 7,
+            "name": "Butterfly Fine Fragrance Mist - Limited Edition",
+            "price": "1699",
+            "category": "new",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwa56e3996/large/028013573_alt_1.jpg",
+            "description": [
+                "Limited edition version of the classic Butterfly scent.",
+                "Notes of vanilla, raspberry, and soft florals for a dreamy aroma.",
+                "Rare and collectible bottle design.",
+                "Perfect for those who love soft and enchanting fragrances."
+            ]
+        },
+        {
+            "id": 8,
+            "name": "Gingham Love Mist - Limited Edition",
+            "price": "1799",
+            "category": "new",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw002baeaf/large/028013006.jpg",
+            "description": [
+                "A luxurious twist on the original Gingham scent.",
+                "Fresh floral and fruity notes with a romantic undertone.",
+                "Comes in an exclusive limited-edition design bottle.",
+                "Makes you feel confident and refreshed all day long."
+            ]
+        }
+    ],
+    "men": [
+        {
+            "id": 1,
+            "name": "Butterfly Men Eau de Toilette",
+            "price": "1099",
+            "category": "men",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw51177d3e/large/028013403_alt_1.jpg",
+            "description": [
+                "Fresh and energetic fragrance with a hint of citrus zest",
+                "Long-lasting scent perfect for daily wear",
+                "Sophisticated blend for confident men",
+                "Perfect for both work and casual occasions"
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Gingham Love Men Cologne",
+            "price": "1199",
+            "category": "men",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwdcac3489/large/028009554.jpg",
+            "description": [
+                "Crisp blend of fresh lavender and sandalwood",
+                "Perfect balance of modern and masculine notes",
+                "Ideal for evening wear",
+                "A refreshing scent that lingers softly"
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Into The Night Men Eau de Cologne",
+            "price": "1299",
+            "category": "men",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw63489c27/large/028009853_alt_1.jpg",
+            "description": [
+                "Bold and mysterious scent for confident men",
+                "Notes of amber, black vanilla, and musk",
+                "Perfect for date nights or special occasions",
+                "Leaves a lasting impression"
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Japanese Cherry Blossom Men Cologne",
+            "price": "1399",
+            "category": "men",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw225c670b/large/028006230.jpg",
+            "description": [
+                "Inspired by nature’s calm and elegance",
+                "Blend of floral wood and subtle spice",
+                "Refreshing and lightweight formula",
+                "Ideal for summer days"
+            ]
+        },
+        {
+            "id": 5,
+            "name": "A Thousand Wishes Men Eau de Toilette",
+            "price": "1499",
+            "category": "men",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwfc689af0/large/028005592.jpg",
+            "description": [
+                "Warm and cozy scent with a hint of sweetness",
+                "Perfect blend of amber, musk, and wood",
+                "Ideal for festive occasions",
+                "Leaves behind an irresistible charm"
+            ]
+        },
+        {
+            "id": 6,
+            "name": "Pure Wonder Men Cologne",
+            "price": "1599",
+            "category": "men",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw0a026b41/large/026636416_alt_1.jpg",
+            "description": [
+                "Clean and luxurious scent with a crisp finish",
+                "Infused with cedarwood and white musk",
+                "Great for both day and night",
+                "Perfect choice for confident personalities"
+            ]
+        },
+        {
+            "id": 7,
+            "name": "Butterfly Men Eau de Toilette - Limited Edition",
+            "price": "1699",
+            "category": "men",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw95aabbb5/large/026692100.jpg",
+            "description": [
+                "Limited edition with richer fragrance layers",
+                "Woody, spicy, and luxurious undertones",
+                "Premium scent crafted for elegance",
+                "Comes in a sleek designer bottle"
+            ]
+        },
+        {
+            "id": 8,
+            "name": "Gingham Love Men Cologne - Limited Edition",
+            "price": "1799",
+            "category": "men",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwef22245f/large/026636427.jpg",
+            "description": [
+                "Exclusive edition of Gingham Love fragrance",
+                "Deep and bold notes of cedarwood and amber",
+                "Perfect for gifting or collection",
+                "Long-lasting fragrance with premium finish"
+            ]
+        }
+    ],
+    "airfreshner": [
+        {
+            "id": 1,
+            "name": "Butterfly Air Freshener Spray",
+            "price": "399",
+            "category": "airfreshner",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwa8d8d22a/large/026680700_alt_1.jpg",
+            "description": [
+                "Delivers instant freshness with a floral breeze",
+                "Eliminates odors effectively in seconds",
+                "Perfect for bedrooms and living areas",
+                "Leaves a soft, uplifting aroma all day long"
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Gingham Love  Spray",
+            "price": "449",
+            "category": "airfreshner",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwc937159b/large/028002434.jpg",
+            "description": [
+                "Infused with sweet floral and citrus tones",
+                "Instantly brightens your space",
+                "Long-lasting freshness with minimal spray",
+                "Ideal for home, office, or car use"
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Into The Night Air Freshener Spray",
+            "price": "499",
+            "category": "airfreshner",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw9c4a0923/large/026636139_alt_1.jpg",
+            "description": [
+                "Rich and luxurious fragrance blend",
+                "Adds a touch of elegance to your room",
+                "Perfect for evening vibes and relaxation",
+                "Long-lasting aroma that sets the mood"
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Japanese Cherry Blossom Air Freshener Spray",
+            "price": "549",
+            "category": "airfreshner",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw3f2461ec/large/026634620_alt_1.jpg",
+            "description": [
+                "Inspired by Japanese cherry blossoms in bloom",
+                "Soft floral aroma for a peaceful atmosphere",
+                "Gentle yet refreshing scent experience",
+                "Enhances mood and relaxation instantly"
+            ]
+        },
+        {
+            "id": 5,
+            "name": "A Thousand Wishes Air Freshener Spray",
+            "price": "599",
+            "category": "airfreshner",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dwfd92ed48/large/028000668.jpg",
+            "description": [
+                "Warm, cozy scent with sparkling notes",
+                "Perfect for celebrations or festive moments",
+                "Instantly eliminates unpleasant odors",
+                "Keeps your home smelling inviting for hours"
+            ]
+        },
+        {
+            "id": 6,
+            "name": "Pure Wonder Air Freshener Spray",
+            "price": "649",
+            "category": "airfreshner",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw0ac21fd6/large/028002120.jpg",
+            "description": [
+                "Clean and refreshing blend with a hint of floral",
+                "Perfect for creating a spa-like atmosphere",
+                "Ideal for kitchens, bathrooms, or offices",
+                "Leaves a crisp and calming fragrance trail"
+            ]
+        },
+        {
+            "id": 7,
+            "name": "Butterfly Air Freshener Spray - Limited Edition",
+            "price": "699",
+            "category": "airfreshner",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw28f00281/large/028008666.jpg",
+            "description": [
+                "Limited edition luxury fragrance spray",
+                "Elegant floral notes with a powdery finish",
+                "Perfect for gifting or decor enhancement",
+                "Fills your room with a premium, lasting aroma"
+            ]
+        },
+        {
+            "id": 8,
+            "name": "Gingham Love Air - Limited Edition",
+            "price": "749",
+            "category": "airfreshner",
+            "img": "https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw0c5eca6f/large/028008227.jpg",
+            "description": [
+                "Exclusive fragrance blend for limited edition lovers",
+                "Crisp and classy scent with subtle warmth",
+                "Instant freshness with just one spray",
+                "Transforms any space into a premium experience"
+            ]
+        }
+    ]
+}
